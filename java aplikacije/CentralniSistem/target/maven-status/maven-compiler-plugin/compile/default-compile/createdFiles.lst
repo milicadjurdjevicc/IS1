@@ -1,0 +1,11 @@
+com\mycompany\centralnisistem\JAXRSConfiguration.class
+com\mycompany\centralnisistem\resources\Kategorije.class
+com\mycompany\centralnisistem\resources\Korisnici.class
+com\mycompany\centralnisistem\resources\Paketi.class
+com\mycompany\centralnisistem\resources\Slusanja.class
+com\mycompany\centralnisistem\resources\Ocene.class
+com\mycompany\centralnisistem\resources\Omiljeno.class
+com\mycompany\centralnisistem\resources\AudioSnimci.class
+com\mycompany\centralnisistem\resources\JavaEE8Resource.class
+com\mycompany\centralnisistem\resources\Pretplate.class
+com\mycompany\centralnisistem\resources\Mesta.class
